@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+
+# Generated output (the notebook can regenerate this from the raw data)
+cleaned_boston_crime_data.csv
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+~$*.docx
